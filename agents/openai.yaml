@@ -1,0 +1,4 @@
+interface:
+  display_name: "SEO Search Appearance"
+  short_description: "Check snippets, markup, media and citations in AI answers"
+  default_prompt: "Use $seo-search-appearance to compare the search result with the page, identify discrepancies and explain how to verify a fix."
