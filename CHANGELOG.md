@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.1.0-rc.7
+
+- Check response fields and original destinations when a normalized URL obscures which page supplied a search preview.
+- Show the number of parameter filters, Page availability and response completeness in the shared OpenLinx queries.
+- Explain how to replace a manual installation without retaining files from older versions.
+
 ## 0.1.0-rc.6
 
 - Separate Google Search AI evidence in Web search from Discover. Verify the actual citation independently of a UK referral marker.
