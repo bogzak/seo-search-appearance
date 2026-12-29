@@ -10,7 +10,7 @@ Use [Google product and site checks](references/ai-search.md) for a Google-Exten
 
 > Here is a dated result, page response and the selected product. Find the likely source of the wrong promise. Separate the immediate template check from later search evidence.
 
-[Examples](examples/english.md) · [Audit guide](references/search-appearance.md)
+[Examples](examples/english.md) · [Audit guide](references/search-appearance.md) · [Browse all SEO skills for Google and Yandex](https://github.com/bogzak/seo-skills)
 
 ## Install
 
